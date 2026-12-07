@@ -34,7 +34,7 @@ references/
   09-指令未知时的学习流程.md   空白工程反推学习法 / 模板块抄用法
   10-手册检索法.md            两份官方手册的离线索引与检索方法
 scripts/                    11 个 PowerShell 工具 + 2 个 Python 工具
-examples/                   骨架块、模板块、历史生成器、文档生成脚本
+examples/                   骨架块 + 变量清单、历史生成器、文档生成脚本
 ```
 
 ## 快速开始
@@ -89,7 +89,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$S\Build-TestProject.ps
 
 > **系统指令（TON/TOF/TP/CTU/CTD/CTUD/CONV/JMP）禁止手写 XML**——
 > 手写的 TON 在任何工程都会报"CPU 或库版本不支持块 TON"，而 TIA 自己导出的同一条导入正常。
-> 正确做法见 `references/09`：抄模板块，或让用户在 GUI 里放好并填满引脚后导出。
+> 正确做法见 `references/09`：从已有工程导出同族指令的块当模板（本仓库不含业务模板块），
+> 或让用户在 GUI 里放好并填满引脚后导出。
 
 ## 安全提醒
 
