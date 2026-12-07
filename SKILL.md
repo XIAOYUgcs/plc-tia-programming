@@ -64,6 +64,7 @@ Python（生成/解析/文档）：
 
 | 需要了解 | 文件 |
 |---|---|
+| **换一台电脑部署（环境/权限/路径适配）** | `references/00-换机部署.md` |
 | 环境、脚本清单、TIA 操作细节、增量编译陷阱 | `references/01-环境与脚本.md` |
 | LAD XML 结构 + `ladlib.py` 用法 | `references/02-LAD生成器API.md` |
 | **20 条踩坑与正确做法（最重要）** | `references/03-经验与踩坑清单.md` |
@@ -79,6 +80,7 @@ Python（生成/解析/文档）：
 
 | 脚本 | 作用 |
 |---|---|
+| `Check-Environment.ps1` | **换机自检**：PowerShell/Openness DLL/权限组/Python/git/TIA 实例 |
 | `List-Tia.ps1` | 列出运行中的 TIA 实例与工程路径 |
 | `Go-Offline.ps1` | 转离线（在线不能导入导出块）|
 | `Manage-Blocks.ps1` | 列块 / `-ExportBlock` 导出 / `-DeleteBlock` 删除 |

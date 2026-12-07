@@ -19,6 +19,7 @@
 
 | 脚本 | 用法 | 说明 |
 |---|---|---|
+| `Check-Environment.ps1` | `Check-Environment.ps1 [-PortalRoot ...]` | **换机器后先跑这个**：自检 PowerShell/TIA/Openness DLL/权限组/Python/git/实例 |
 | `List-Tia.ps1` | `List-Tia.ps1` | 列出运行中的 TIA 实例与其工程路径（改程序前先确认工程） |
 | `Go-Offline.ps1` | `Go-Offline.ps1` | 转离线；在线时无法导出/导入块 |
 | `Manage-Blocks.ps1` | `-ExportBlock '炉体1' -ExportTo x.xml` / `-DeleteBlock 'x'` / 无参=列块 | 导出基线、删块 |

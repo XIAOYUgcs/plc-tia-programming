@@ -92,6 +92,20 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$S\Build-TestProject.ps
 > 正确做法见 `references/09`：从已有工程导出同族指令的块当模板（本仓库不含业务模板块），
 > 或让用户在 GUI 里放好并填满引脚后导出。
 
+
+## 换一台电脑使用（多设备部署）
+
+1. **前提**：Windows + TIA Portal V17（含 Openness）+ 当前用户属于 `Siemens TIA Openness` 用户组 + PowerShell 5.1（Python 3.10+ 可选）；
+2. **获取**：`git clone https://github.com/XIAOYUgcs/plc-tia-programming.git`（或下载 zip / 直接拷贝目录）；
+3. **安装**：放到 `C:\Users\<用户>\.dsh\skills\plc-tia-programming\`（本机所有工程可用）或 `<工程>\.dsh\skills\...`；
+4. **自检**：
+   ```powershell
+   powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\Check-Environment.ps1
+   ```
+5. **适配路径**：脚本默认 Openness 在 `F:\Program Files\Siemens\Automation\Portal V17`，
+   多数机器是 `C:\Program Files\...` —— 调用时加 `-PortalRoot`，或批量改脚本默认值；
+6. 详细步骤、权限组设置、8 类常见报错见 **`references/00-换机部署.md`**。
+
 ## 安全提醒
 
 1. **改任何东西之前先备份整个工程目录到工程目录之外**（否则 TIA 会报"多个起始文件"）；
