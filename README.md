@@ -1,5 +1,18 @@
 # 博图（TIA Portal）PLC 编程 Skill
 
+> ## 🤖 给 AI 的一句话安装指令
+>
+> 复制下面这段发给你的 AI，它就能自己装好并开始用：
+>
+> ```
+> 请从这个 GitHub 仓库安装并启用 skill：
+> https://github.com/XIAOYUgcs/plc-tia-programming
+> git clone 到 ~/.dsh/skills/plc-tia-programming（Windows: C:\Users\<用户>\.dsh\skills\），
+> 装好后读 SKILL.md 并按其 references/ 执行；安装前先跑 scripts/Check-Environment.ps1 自检环境。
+> ```
+>
+> 详细步骤见 **[INSTALL.md](INSTALL.md)**。要求：Windows + TIA Portal V17（含 Openness）+ `Siemens TIA Openness` 用户组。
+
 给 AI 助手（DeepSeek Harness / Claude Code 等支持 SKILL.md 的代理）用的**博图 PLC 编程技能包**：
 从用户给的 I/O 变量表出发，设计块结构、生成/修改 LAD 程序段、用 Openness 导入编译下载，
 排查现场故障，并输出《程序说明文档》。
