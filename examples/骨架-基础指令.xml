@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Document>
+  <Engineering version="V17" />
+  <SW.Blocks.FC ID="0" CompositionName="Blocks">
+    <AttributeList>
+      <Interface><Sections xmlns="http://www.siemens.com/automation/Openness/SW/Interface/v5">
+        <Section Name="Input" /><Section Name="Output" /><Section Name="InOut" />
+        <Section Name="Temp" /><Section Name="Constant" /><Section Name="Return" />
+      </Sections></Interface>
+      <Name>骨架_基础指令</Name><Number>201</Number>
+      <ProgrammingLanguage>LAD</ProgrammingLanguage><MemoryLayout>Optimized</MemoryLayout>
+    </AttributeList>
+    <ObjectList>
+      <MultilingualText ID="1" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="2" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+      <MultilingualText ID="3" CompositionName="Title"><ObjectList><MultilingualTextItem ID="4" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>基础指令骨架</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText>
+    </ObjectList>
+<SW.Blocks.CompileUnit ID="3017" CompositionName="CompileUnits"><AttributeList><NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4"><Parts><Part Name="MUL" UId="3001"><TemplateValue Name="SrcType" Type="Type">Int</TemplateValue><TemplateValue Name="Card" Type="Cardinality">2</TemplateValue></Part>
+<Access Scope="GlobalVariable" UId="3002"><Symbol><Component Name="演示_启动" /></Symbol></Access>
+<Part Name="Contact" UId="3003" />
+<Access Scope="GlobalVariable" UId="3007"><Symbol><Component Name="演示_值1" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3009"><Symbol><Component Name="演示_值2" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3011"><Symbol><Component Name="演示_结果" /></Symbol></Access>
+<Part Name="Coil" UId="3013" />
+<Access Scope="GlobalVariable" UId="3015"><Symbol><Component Name="演示_输出3" /></Symbol></Access></Parts><Wires><Wire UId="3004"><Powerrail /><NameCon UId="3003" Name="in" /></Wire>
+<Wire UId="3005"><IdentCon UId="3002" /><NameCon UId="3003" Name="operand" /></Wire>
+<Wire UId="3006"><NameCon UId="3003" Name="out" /><NameCon UId="3001" Name="en" /></Wire>
+<Wire UId="3008"><IdentCon UId="3007" /><NameCon UId="3001" Name="in1" /></Wire>
+<Wire UId="3010"><IdentCon UId="3009" /><NameCon UId="3001" Name="in2" /></Wire>
+<Wire UId="3012"><NameCon UId="3001" Name="out" /><IdentCon UId="3011" /></Wire>
+<Wire UId="3014"><NameCon UId="3001" Name="eno" /><NameCon UId="3013" Name="in" /></Wire>
+<Wire UId="3016"><IdentCon UId="3015" /><NameCon UId="3013" Name="operand" /></Wire></Wires></FlgNet></NetworkSource><ProgrammingLanguage>LAD</ProgrammingLanguage></AttributeList><ObjectList><MultilingualText ID="3018" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="3019" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText><MultilingualText ID="3020" CompositionName="Title"><ObjectList><MultilingualTextItem ID="3021" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>N1 MUL</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText></ObjectList></SW.Blocks.CompileUnit><SW.Blocks.CompileUnit ID="3038" CompositionName="CompileUnits"><AttributeList><NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4"><Parts><Part Name="DIV" UId="3022"><TemplateValue Name="SrcType" Type="Type">Int</TemplateValue></Part>
+<Access Scope="GlobalVariable" UId="3023"><Symbol><Component Name="演示_启动" /></Symbol></Access>
+<Part Name="Contact" UId="3024" />
+<Access Scope="GlobalVariable" UId="3028"><Symbol><Component Name="演示_值1" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3030"><Symbol><Component Name="演示_值2" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3032"><Symbol><Component Name="演示_结果" /></Symbol></Access>
+<Part Name="Coil" UId="3034" />
+<Access Scope="GlobalVariable" UId="3036"><Symbol><Component Name="演示_输出3" /></Symbol></Access></Parts><Wires><Wire UId="3025"><Powerrail /><NameCon UId="3024" Name="in" /></Wire>
+<Wire UId="3026"><IdentCon UId="3023" /><NameCon UId="3024" Name="operand" /></Wire>
+<Wire UId="3027"><NameCon UId="3024" Name="out" /><NameCon UId="3022" Name="en" /></Wire>
+<Wire UId="3029"><IdentCon UId="3028" /><NameCon UId="3022" Name="in1" /></Wire>
+<Wire UId="3031"><IdentCon UId="3030" /><NameCon UId="3022" Name="in2" /></Wire>
+<Wire UId="3033"><NameCon UId="3022" Name="out" /><IdentCon UId="3032" /></Wire>
+<Wire UId="3035"><NameCon UId="3022" Name="eno" /><NameCon UId="3034" Name="in" /></Wire>
+<Wire UId="3037"><IdentCon UId="3036" /><NameCon UId="3034" Name="operand" /></Wire></Wires></FlgNet></NetworkSource><ProgrammingLanguage>LAD</ProgrammingLanguage></AttributeList><ObjectList><MultilingualText ID="3039" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="3040" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText><MultilingualText ID="3041" CompositionName="Title"><ObjectList><MultilingualTextItem ID="3042" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>N2 DIV</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText></ObjectList></SW.Blocks.CompileUnit><SW.Blocks.CompileUnit ID="3055" CompositionName="CompileUnits"><AttributeList><NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4"><Parts><Part Name="Eq" UId="3043"><TemplateValue Name="SrcType" Type="Type">Int</TemplateValue></Part>
+<Access Scope="GlobalVariable" UId="3044"><Symbol><Component Name="演示_启动" /></Symbol></Access>
+<Part Name="Contact" UId="3045" />
+<Access Scope="GlobalVariable" UId="3049"><Symbol><Component Name="演示_值1" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3051"><Symbol><Component Name="演示_值2" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3053"><Symbol><Component Name="演示_输出1" /></Symbol></Access></Parts><Wires><Wire UId="3046"><Powerrail /><NameCon UId="3045" Name="in" /></Wire>
+<Wire UId="3047"><IdentCon UId="3044" /><NameCon UId="3045" Name="operand" /></Wire>
+<Wire UId="3048"><NameCon UId="3045" Name="out" /><NameCon UId="3043" Name="pre" /></Wire>
+<Wire UId="3050"><IdentCon UId="3049" /><NameCon UId="3043" Name="in1" /></Wire>
+<Wire UId="3052"><IdentCon UId="3051" /><NameCon UId="3043" Name="in2" /></Wire>
+<Wire UId="3054"><NameCon UId="3043" Name="out" /><IdentCon UId="3053" /></Wire></Wires></FlgNet></NetworkSource><ProgrammingLanguage>LAD</ProgrammingLanguage></AttributeList><ObjectList><MultilingualText ID="3056" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="3057" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText><MultilingualText ID="3058" CompositionName="Title"><ObjectList><MultilingualTextItem ID="3059" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>N3 Eq</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText></ObjectList></SW.Blocks.CompileUnit><SW.Blocks.CompileUnit ID="3072" CompositionName="CompileUnits"><AttributeList><NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4"><Parts><Part Name="Lt" UId="3060"><TemplateValue Name="SrcType" Type="Type">Int</TemplateValue></Part>
+<Access Scope="GlobalVariable" UId="3061"><Symbol><Component Name="演示_启动" /></Symbol></Access>
+<Part Name="Contact" UId="3062" />
+<Access Scope="GlobalVariable" UId="3066"><Symbol><Component Name="演示_值1" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3068"><Symbol><Component Name="演示_值2" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3070"><Symbol><Component Name="演示_输出2" /></Symbol></Access></Parts><Wires><Wire UId="3063"><Powerrail /><NameCon UId="3062" Name="in" /></Wire>
+<Wire UId="3064"><IdentCon UId="3061" /><NameCon UId="3062" Name="operand" /></Wire>
+<Wire UId="3065"><NameCon UId="3062" Name="out" /><NameCon UId="3060" Name="pre" /></Wire>
+<Wire UId="3067"><IdentCon UId="3066" /><NameCon UId="3060" Name="in1" /></Wire>
+<Wire UId="3069"><IdentCon UId="3068" /><NameCon UId="3060" Name="in2" /></Wire>
+<Wire UId="3071"><NameCon UId="3060" Name="out" /><IdentCon UId="3070" /></Wire></Wires></FlgNet></NetworkSource><ProgrammingLanguage>LAD</ProgrammingLanguage></AttributeList><ObjectList><MultilingualText ID="3073" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="3074" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText><MultilingualText ID="3075" CompositionName="Title"><ObjectList><MultilingualTextItem ID="3076" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>N4 Lt</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText></ObjectList></SW.Blocks.CompileUnit><SW.Blocks.CompileUnit ID="3093" CompositionName="CompileUnits"><AttributeList><NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4"><Parts><Part Name="SHL" UId="3077"><TemplateValue Name="SrcType" Type="Type">Int</TemplateValue></Part>
+<Access Scope="GlobalVariable" UId="3078"><Symbol><Component Name="演示_启动" /></Symbol></Access>
+<Part Name="Contact" UId="3079" />
+<Access Scope="GlobalVariable" UId="3083"><Symbol><Component Name="演示_值1" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3085"><Symbol><Component Name="演示_值2" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3087"><Symbol><Component Name="演示_结果" /></Symbol></Access>
+<Part Name="Coil" UId="3089" />
+<Access Scope="GlobalVariable" UId="3091"><Symbol><Component Name="演示_输出3" /></Symbol></Access></Parts><Wires><Wire UId="3080"><Powerrail /><NameCon UId="3079" Name="in" /></Wire>
+<Wire UId="3081"><IdentCon UId="3078" /><NameCon UId="3079" Name="operand" /></Wire>
+<Wire UId="3082"><NameCon UId="3079" Name="out" /><NameCon UId="3077" Name="en" /></Wire>
+<Wire UId="3084"><IdentCon UId="3083" /><NameCon UId="3077" Name="in" /></Wire>
+<Wire UId="3086"><IdentCon UId="3085" /><NameCon UId="3077" Name="n" /></Wire>
+<Wire UId="3088"><NameCon UId="3077" Name="out" /><IdentCon UId="3087" /></Wire>
+<Wire UId="3090"><NameCon UId="3077" Name="eno" /><NameCon UId="3089" Name="in" /></Wire>
+<Wire UId="3092"><IdentCon UId="3091" /><NameCon UId="3089" Name="operand" /></Wire></Wires></FlgNet></NetworkSource><ProgrammingLanguage>LAD</ProgrammingLanguage></AttributeList><ObjectList><MultilingualText ID="3094" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="3095" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText><MultilingualText ID="3096" CompositionName="Title"><ObjectList><MultilingualTextItem ID="3097" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>N10 SHL</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText></ObjectList></SW.Blocks.CompileUnit><SW.Blocks.CompileUnit ID="3114" CompositionName="CompileUnits"><AttributeList><NetworkSource><FlgNet xmlns="http://www.siemens.com/automation/Openness/SW/NetworkSource/FlgNet/v4"><Parts><Part Name="SHR" UId="3098"><TemplateValue Name="SrcType" Type="Type">Int</TemplateValue></Part>
+<Access Scope="GlobalVariable" UId="3099"><Symbol><Component Name="演示_启动" /></Symbol></Access>
+<Part Name="Contact" UId="3100" />
+<Access Scope="GlobalVariable" UId="3104"><Symbol><Component Name="演示_值1" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3106"><Symbol><Component Name="演示_值2" /></Symbol></Access>
+<Access Scope="GlobalVariable" UId="3108"><Symbol><Component Name="演示_结果" /></Symbol></Access>
+<Part Name="Coil" UId="3110" />
+<Access Scope="GlobalVariable" UId="3112"><Symbol><Component Name="演示_输出3" /></Symbol></Access></Parts><Wires><Wire UId="3101"><Powerrail /><NameCon UId="3100" Name="in" /></Wire>
+<Wire UId="3102"><IdentCon UId="3099" /><NameCon UId="3100" Name="operand" /></Wire>
+<Wire UId="3103"><NameCon UId="3100" Name="out" /><NameCon UId="3098" Name="en" /></Wire>
+<Wire UId="3105"><IdentCon UId="3104" /><NameCon UId="3098" Name="in" /></Wire>
+<Wire UId="3107"><IdentCon UId="3106" /><NameCon UId="3098" Name="n" /></Wire>
+<Wire UId="3109"><NameCon UId="3098" Name="out" /><IdentCon UId="3108" /></Wire>
+<Wire UId="3111"><NameCon UId="3098" Name="eno" /><NameCon UId="3110" Name="in" /></Wire>
+<Wire UId="3113"><IdentCon UId="3112" /><NameCon UId="3110" Name="operand" /></Wire></Wires></FlgNet></NetworkSource><ProgrammingLanguage>LAD</ProgrammingLanguage></AttributeList><ObjectList><MultilingualText ID="3115" CompositionName="Comment"><ObjectList><MultilingualTextItem ID="3116" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text /></AttributeList></MultilingualTextItem></ObjectList></MultilingualText><MultilingualText ID="3117" CompositionName="Title"><ObjectList><MultilingualTextItem ID="3118" CompositionName="Items"><AttributeList><Culture>zh-CN</Culture><Text>N11 SHR</Text></AttributeList></MultilingualTextItem></ObjectList></MultilingualText></ObjectList></SW.Blocks.CompileUnit>  </SW.Blocks.FC>
+</Document>

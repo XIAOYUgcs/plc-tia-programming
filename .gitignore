@@ -1,0 +1,23 @@
+# 测试/临时产物
+__pycache__/
+*.pyc
+dist/
+out/
+
+# TIA 工程（体积大、含业务数据，不入库）
+*.ap17
+System/
+Vci/
+XRef/
+SearchIndex/
+
+# 生成物
+*.docx
+*.pdf
+*.pptx
+
+# 编辑器
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
